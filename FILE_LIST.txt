@@ -1,0 +1,35 @@
+Research Project - Complete File List
+========================================
+
+Total Files: 15
+
+1. main.py
+2. requirements.txt
+3. README.md
+4. COMPLETE_PROJECT_SUMMARY.md
+5. PROJECT_SETUP_INSTRUCTIONS.md
+
+Documentation (docs/):
+6. docs/algorithm_design.md
+7. docs/case_study_template.md
+8. docs/literature_review_template.md
+9. docs/paper_draft_template.md
+
+Source Code - Models (src/models/):
+10. src/models/baseline_cnn.py
+11. src/models/haff_cnn.py
+12. src/models/__init__.py
+
+Source Code - Training (src/training/):
+13. src/training/trainer.py
+
+Source Code - Evaluation (src/evaluation/):
+14. src/evaluation/evaluator.py
+
+Source Code - Utils (src/utils/):
+15. src/utils/logger.py
+
+========================================
+All files are included in the ZIP archive.
+This project is ready for research submission.
+
